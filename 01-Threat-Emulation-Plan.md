@@ -40,11 +40,13 @@ tree C: /F
 ```
 * The agent will delete the file "important_doc.txt"  
 ``` 
+cd C:\Users\benhacked\desktop 
  
+del important_doc.txt
 ```
-* The agent will create a scheduled task called "bad.exe"  
+* The agent will create a scheduled task called "BAD" 
 ``` 
-bad.exe 
+SCHTASKS /CREATE /SC DAILY /TN "BAD" /TR "C:\Windows\System32\notepad.exe" /ST 16:30 /RU benhacked
 ```
  
 After this has finished running, the operation will end automatically, and there will be a short debrief on the impact. 
