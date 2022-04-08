@@ -32,7 +32,7 @@ systeminfo
 ```
 * A tree command will be run to list out directory information  
 ```  
-
+tree C: /F
 ```
 * The agent will upload a file called **wdm.exe** to the desktop  
 ```  
