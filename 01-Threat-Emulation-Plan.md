@@ -28,7 +28,7 @@ In order to successfully emulate this behavior, Caldera will be configured to la
 * A Caldera operation will automatically run, executing commands via **cmd.exe** using base64 obfuscation   
 * A command will be run to get system information 
 ```  
-
+systeminfo
 ```
 * A tree command will be run to list out directory information  
 ```  
