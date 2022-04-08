@@ -34,14 +34,16 @@ systeminfo
 ```  
 tree C: /F
 ```
-* The agent will upload a file called **wdm.exe** to the desktop  
+* The agent will navigate into the correct directory so that following commands are located in visible areas
+``` 
+cd C:\Users\benhacked\desktop  
+```
+* The agent will create a file called **wdm.txt** to the desktop (to emulate the malicious file upload) 
 ```  
-
+echo This is an emulation file > wdm.txt
 ```
 * The agent will delete the file "important_doc.txt"  
 ``` 
-cd C:\Users\benhacked\desktop 
- 
 del important_doc.txt
 ```
 * The agent will create a scheduled task called "BAD" 
