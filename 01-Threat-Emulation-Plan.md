@@ -34,9 +34,9 @@ systeminfo
 ```  
 tree C: /F
 ```
-* The agent will navigate into the correct directory so that following commands are located in visible areas
+* The agent will navigate into the correct directory so that the following commands are located in visible areas
 ``` 
-cd C:\Users\benhacked\desktop  
+cd Desktop  
 ```
 * The agent will create a file called **wdm.txt** to the desktop (to emulate the malicious file upload) 
 ```  
